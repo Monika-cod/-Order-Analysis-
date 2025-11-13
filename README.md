@@ -89,4 +89,7 @@ This shows an inefficient discount structure, reducing profitability instead of 
 4. Time-based analysis allowed teams to plan marketing and sales campaigns during high-demand periods.
 5. Overall, the dashboard enabled data-driven decision-making, boosting revenue efficiency and strategic clarity.
 
+Screenshot of dashboard 
+https://github.com/Monika-cod/-Order-Analysis-/blob/main/Order%20data%20analysis.png
+
 
